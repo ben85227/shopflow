@@ -1,4 +1,5 @@
-import { useRef, useEffect, RefObject } from 'react'
+import { useRef, useEffect } from 'react'
+import type { RefObject } from 'react'
 import { Link } from 'react-router-dom'
 import { useAuthStore } from '../../stores/authStore'
 import { useLocalCartStore } from '../../stores/cartStore'
